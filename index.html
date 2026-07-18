@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Tahouri Edu Games | زوج و فرد</title>
+
+<link rel="icon"
+href="assets/icons/favicon.png">
+
+<link rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+<!-- صفحه شروع -->
+
+<section
+id="startScreen"
+class="card">
+
+<h1>
+
+🎮 بازی زوج و فرد
+
+</h1>
+
+<p class="subtitle">
+
+ریاضی پایه ششم
+
+</p>
+
+<img
+src="assets/images/math.png"
+class="heroImage">
+
+<input
+type="text"
+id="playerName"
+placeholder="نام خود را وارد کنید">
+
+<button id="startBtn">
+
+🚀 شروع بازی
+
+</button>
+
+<div class="footer">
+
+طراحی و تولید
+
+<br>
+
+👨‍🏫 سیداسداله طهوری
+
+</div>
+
+</section>
+
+
+
+
+
+<!-- صفحه بازی -->
+
+<section
+id="gameScreen"
+class="card hidden">
+
+<div class="topBar">
+
+<div>
+
+👤
+
+<span id="showName">
+
+</span>
+
+</div>
+
+<div>
+
+⭐
+
+<span id="score">
+
+0
+
+</span>
+
+</div>
+
+</div>
+
+
+
+<div class="progressText">
+
+سؤال
+
+<span id="questionNumber">
+
+1
+
+</span>
+
+از
+
+<span id="totalQuestions">
+
+10
+
+</span>
+
+</div>
+
+
+
+<div class="progress">
+
+<div
+id="progressBar"
+class="progressBar">
+
+</div>
+
+</div>
+
+
+
+<div
+id="number"
+class="numberBox">
+
+
+
+</div>
+
+
+
+<div class="buttons">
+
+<button
+id="evenBtn"
+class="evenButton">
+
+🟢 زوج
+
+</button>
+
+<button
+id="oddBtn"
+class="oddButton">
+
+🔵 فرد
+
+</button>
+
+</div>
+
+
+
+<div
+id="message"
+class="message">
+
+</div>
+
+</section>
+
+
+
+
+
+
+<!-- صفحه پایان -->
+
+<section
+id="endScreen"
+class="card hidden">
+
+<h1>
+
+🏆 پایان بازی
+
+</h1>
+
+<h2>
+
+👤
+
+<span id="finalName">
+
+</span>
+
+</h2>
+
+<p>
+
+پاسخ صحیح
+
+<span id="correctCount">
+
+0
+
+</span>
+
+</p>
+
+<p>
+
+امتیاز
+
+⭐
+
+<span id="finalScore">
+
+0
+
+</span>
+
+</p>
+
+<p>
+
+درصد موفقیت
+
+<span id="percentResult">
+
+0
+
+</span>
+
+٪
+
+</p>
+
+<div
+id="stars"
+class="stars">
+
+☆☆☆☆☆
+
+</div>
+
+<button
+id="restartBtn">
+
+🔄 دوباره بازی
+
+</button>
+
+</section>
+
+</div>
+
+
+
+<audio id="correctSound">
+
+<source
+src="assets/sounds/correct.wav"
+type="audio/wav">
+
+</audio>
+
+<audio id="wrongSound">
+
+<source
+src="assets/sounds/wrong.wav"
+type="audio/wav">
+
+</audio>
+
+<audio id="winSound">
+
+<source
+src="assets/sounds/win.wav"
+type="audio/wav">
+
+</audio>
+
+<script src="questions.js"></script>
+
+<script src="game.js"></script>
+
+</body>
+
+</html>
+<div class="version">
+
+Version 1.0 Final
+
+</div>
